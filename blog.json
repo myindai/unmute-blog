@@ -1,0 +1,73 @@
+{
+  "app": "unmute",
+  "repo": "myind-ai/unmute-blog",
+  "origin": "https://myind-ai.github.io",
+  "base": "/unmute-blog/",
+  "hub": "/unmute-blog/",
+  "name": "Unmute",
+  "title": "Speaking practice you can do alone",
+  "description": "Short, practical guides to speaking clearly: exercises, plans and tests you can repeat.",
+  "job": "Practise speaking before it matters",
+  "text": "A few minutes a day, out loud, with Tara, your AI speaking buddy. See your filler words, pace and pauses change over time.",
+  "site": "https://unmute.myind.ai",
+  "store": "https://apps.apple.com/app/id6763444426",
+  "get": [
+    "Get the app",
+    "https://apps.apple.com/app/id6763444426"
+  ],
+  "getLong": "Get it on the App Store",
+  "nav": [
+    [
+      "Articles",
+      "/unmute-blog/"
+    ],
+    [
+      "About the app",
+      "https://unmute.myind.ai"
+    ],
+    [
+      "Source on GitHub",
+      "https://github.com/myind-ai/unmute-blog"
+    ]
+  ],
+  "legal": [
+    [
+      "Privacy",
+      "https://unmute.myind.ai/privacy"
+    ],
+    [
+      "Terms",
+      "https://unmute.myind.ai/terms"
+    ]
+  ],
+  "bg": "#FAF6EE",
+  "hard": false,
+  "empty": "The first ones are being written.",
+  "family": [
+    [
+      "Find and look after the files on your phone (Myind)",
+      "https://myind-ai.github.io/myind-blog/"
+    ],
+    [
+      "Manga, manhwa and manhua, explained (Drishan)",
+      "https://myind-ai.github.io/drishan-blog/"
+    ],
+    [
+      "Resumes and interviews, step by step (Kaabil AI)",
+      "https://myind-ai.github.io/kaabil-blog/"
+    ],
+    [
+      "Habits and reminders that hold up (Relog)",
+      "https://myind-ai.github.io/relog-blog/"
+    ],
+    [
+      "Find customers by being useful (OpenReply)",
+      "https://myind-ai.github.io/openreply-blog/"
+    ],
+    [
+      "Alternate history and shared stories (WhatIf)",
+      "https://myind-ai.github.io/whatif-blog/"
+    ]
+  ],
+  "indexnow": "f86a79eb6e2b61b2d09968c6aafefd19"
+}
