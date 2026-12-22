@@ -3,7 +3,7 @@ title: "Impromptu Speaking Practice: 40 Topics and a Simple Method"
 meta_title: "Impromptu Speaking Practice: 40 Topics + Method"
 description: "Impromptu speaking practice with 40 original topics, from easy to awkward, and a four-step method for answering any of them in about one minute."
 keyword: "impromptu speaking practice"
-date: "2027-01-03"
+date: "2027-01-02"
 checked: true
 ---
 

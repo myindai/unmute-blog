@@ -3,7 +3,7 @@ title: "How to Speak Confidently in Meetings"
 meta_title: "How to Speak Confidently in Meetings: 5 Habits"
 description: "How to speak confidently in meetings: lead with your point, drop the apology, land your last word, and handle pushback. With before-and-after lines."
 keyword: "how to speak confidently in meetings"
-date: "2027-01-15"
+date: "2027-01-13"
 checked: true
 ---
 

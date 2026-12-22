@@ -3,7 +3,7 @@ title: "Talking Too Fast When Nervous? How to Slow Down"
 meta_title: "How to Speak Slower When You Are Nervous"
 description: "How to speak slower when nerves speed you up: control the first 20 seconds, build in stopping points, and reset if you notice you are racing."
 keyword: "how to speak slower"
-date: "2027-01-20"
+date: "2027-01-17"
 checked: true
 ---
 

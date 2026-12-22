@@ -3,7 +3,7 @@ title: "Read Aloud Practice: 8 Short Paragraphs and How to Use Them"
 meta_title: "Read Aloud Practice: 8 Free Short Paragraphs"
 description: "Free read aloud practice: eight original short paragraphs, each training one skill such as pace, word endings or pauses, plus a simple daily method."
 keyword: "read aloud practice"
-date: "2027-01-05"
+date: "2027-01-04"
 checked: true
 ---
 

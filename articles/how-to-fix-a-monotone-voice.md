@@ -3,7 +3,7 @@ title: "How to Fix a Monotone Voice"
 meta_title: "Monotone Voice: What Causes It and How to Fix It"
 description: "A monotone voice stays on one note, so nothing stands out. Learn four things you can vary, five short drills, and how to check your progress."
 keyword: "monotone voice"
-date: "2027-01-11"
+date: "2027-01-09"
 checked: true
 ---
 

@@ -3,7 +3,7 @@ title: "How to Read a Teleprompter and Keep Eye Contact"
 meta_title: "Teleprompter Eye Contact: How to Read Naturally"
 description: "Keep teleprompter eye contact with a simple setup: text close to the lens, narrow lines, more distance, and a script written the way you talk."
 keyword: "teleprompter eye contact"
-date: "2027-01-13"
+date: "2027-01-11"
 checked: true
 ---
 

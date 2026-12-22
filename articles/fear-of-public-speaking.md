@@ -3,7 +3,7 @@ title: "Fear of Public Speaking: Small Steps That Help"
 meta_title: "Fear of Public Speaking: Small Steps That Help"
 description: "Fear of public speaking is common. See how to break it into small steps, what to do on the day, and when it is time to talk to a professional."
 keyword: "fear of public speaking"
-date: "2027-01-07"
+date: "2027-01-06"
 checked: true
 ---
 

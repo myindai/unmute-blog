@@ -3,7 +3,7 @@ title: "How to Practise a Presentation in 5 Rounds"
 meta_title: "How to Practice a Presentation in 5 Rounds"
 description: "How to practice a presentation in five rounds, from talking it through to a full dress run, with a schedule for one week, one day or one hour."
 keyword: "how to practice a presentation"
-date: "2026-12-31"
+date: "2026-12-30"
 checked: true
 ---
 
